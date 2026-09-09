@@ -6,6 +6,7 @@ I'm a passionate **Chemical Engineer** researching in **process simulation** , *
 - **Integrating Python with Chemical Engineering**: Building tools and scripts to model complex chemical processes using libraries like **NumPy**, **SciPy**, **Pandas**.
 - **Process Simulation**: Developing simulations for unit operations (e.g., reactors, distillation columns) and full flowsheets, often integrating with simulators like **Aspen Plus** or **DWSIM** via Python APIs.
 - **Optimization**: Crafting algorithms to optimize process parameters, reduce energy consumption, and enhance sustainability using techniques like **linear programming**, **nonlinear optimization**, and **machine learning**.
+- **Chemical Process and Design**: Working on **Exergy analysis**, **Heat exchanger design** and **process integration**.
 - **Open-Source Contributions**: Sharing reusable code for chemical engineering applications to foster collaboration and innovation in the community.
 
 ## 🛠️ Tools & Technologies
