@@ -7,7 +7,8 @@ I'm a passionate **Chemical Engineer** researching in **process simulation** , *
 - **Process Simulation**: Developing simulations for unit operations (e.g., reactors, distillation columns) and full flowsheets, often integrating with simulators like **Aspen Plus** or **DWSIM** via Python APIs.
 - **Optimization**: Crafting algorithms to optimize process parameters, reduce energy consumption, and enhance sustainability using techniques like **linear programming**, **nonlinear optimization**, and **machine learning**.
 - **Chemical Process and Design**: Working on **Exergy analysis**, **Heat exchanger design** and **process integration**.
-- **Predictive maintenance, Fault Diagnosis and Digital Twin**: working on predictive maintenance, fault diagnosis and digital twin in process industry using artificial intelligence (hybrid deep learning modelling, physics-informed neural network) 
+- **Predictive maintenance, Fault Diagnosis and Digital Twin**: working on predictive maintenance, fault diagnosis and digital twin in process industry using artificial intelligence (hybrid deep learning modelling, physics-informed neural network)
+- **RAG (Retrieval Augmented Generation)**: working on the LangChain Python library to build retrieval augmented generation (RAG) agents. The first goal is to create agents for the process industry, followed by the development of ReAct agents. 
 - **Open-Source Contributions**: Sharing reusable code for chemical engineering applications to foster collaboration and innovation in the community.
 
 ## 🛠️ Skills
